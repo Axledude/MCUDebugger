@@ -1,0 +1,22 @@
+{
+  "name": "MCUDebugger",
+  "version": "1.0",
+  "description": "Personal debugging functions and attachments within mcu projects!",
+  "keywords": "debugging, plugin",
+  "repository":
+  {
+    "type": "git",
+    "url": "tbd"
+  },
+  "authors":
+  [
+    {
+      "name": "Axledude",
+      "email": "kamryn.g1708@gmail.com",
+      "url": "N/A"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*"
+}
