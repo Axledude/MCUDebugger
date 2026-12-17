@@ -3,7 +3,16 @@
 Version: v1.xx
 
 Version:        v1.0  
-commit:         "local lib dir inclusion + high level cpp pattern coding with LogicBlock.h"     
-date:           15-12-2026    
-description:    Initial design of the LogicBlock class, resemblence of a literal digital logic transformer as a
-wrapper, Input & Output returns and types still to be considered
+commit:         "Initial commit of MCUDebugger"     
+date:           16-12-2026    
+description:    as described
+
+Version:        v1.1  
+commit:         "TBD"     
+date:           TBD    
+description:    as described
+
+Version:        v2.0 RELEASE!         
+commit:         "TBD"     
+date:           TBD    
+description:    Working first release of MCUDebugger library!
